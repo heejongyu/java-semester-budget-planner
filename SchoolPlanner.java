@@ -1,7 +1,7 @@
 import java.util.Scanner;
 import java.time.LocalDate;
 
-public class project { 
+public class SchoolPlanner { 
     static final double COST_PER_CREDIT = 350.00;
     static final int MAX_WEEKLY_HOURS = 168;
 
