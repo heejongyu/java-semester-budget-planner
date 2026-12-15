@@ -15,5 +15,5 @@ A console-based Java application designed to help college students evaluate thei
 
 ## How to Run
 ```bash
-javac project.java
-java project
+javac SchoolPlanner.java
+java SchoolPlanner
